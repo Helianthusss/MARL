@@ -60,15 +60,3 @@ Nếu bạn muốn chạy một kịch bản cố định:
 ```bash
 python -m src.psppo.ps_ppo_main --n_agents 4 --x_dim 40 --y_dim 40
 ```
-
-## 🧠 Cấu hình Hyperparameters quan trọng
-
-- **Observation Depth**: 3 (Tầm nhìn qua 40 nút giao).
-- **GAT Heads**: 4 (Đa góc nhìn liên kết thông tin).
-- **Deadlock Penalty**: -5.0 (Cân bằng giữa sự an toàn và tốc độ).
-- **Stop Penalty**: -0.5 (Ép Agent phải liên tục rẽ nhánh để tìm đường).
-- **Entropy Coefficient**: 0.1 (Thúc đẩy khám phá các hành động rẽ mới).
-
-## 📊 Theo dõi kết quả
-Dự án được tích hợp sẵn **Weights & Biases (WandB)**. Bạn có thể theo dõi tỉ lệ `Done`, `Deadlocks` và `Reward` trực tuyến thông qua bảng điều khiển của WandB.
-
