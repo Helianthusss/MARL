@@ -47,7 +47,14 @@ pip install -r requirements.txt
 python -m src.curriculum.curriculum_learning --masking_type additive
 ```
 
-### 3. Huấn luyện PS-PPO cơ bản
+### 3. Chạy phương pháp nghiên cứu (Post-Softmax Multiplicative)
+Để chạy mô hình với cơ chế Masking nhân trực tiếp vào xác suất sau Softmax:
+
+```bash
+python -m src.psppo.ps_ppo_main --masking_type multiplicative
+```
+
+### 4. Huấn luyện PS-PPO cơ bản
 Nếu bạn muốn chạy một kịch bản cố định:
 
 ```bash
