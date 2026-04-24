@@ -1,0 +1,38 @@
+# To create an environment from the following requirements use
+# conda env create -f path/to/environment.yml
+
+# Whereas to update the environment use the following commands
+# conda activate flatland
+# conda env update -f environment.yml --prune
+
+name: flatland
+channels:
+  - anaconda
+  - conda-forge
+  - defaults
+dependencies:
+  # Visualization
+  - cairosvg
+  - pycairo
+  - tk
+  - pip
+  - pip:
+    # The world simulation
+    - flatland-rl==2.2.1
+    # Notebooks
+    - jupyter
+    - ipycanvas
+    # Neural networks
+    - torch
+    - torch
+    - torchviz
+    - torch-scatter
+    - torch-sparse
+    - torch-cluster
+    - torch-geometric
+    # To read config files
+    - pyyaml
+    # Weights and Biases
+    - wandb==0.9.5
+    # To keep the env clean
+    - pip-autoremove

@@ -1,0 +1,19 @@
+--extra-index-url https://download.pytorch.org/whl/cu118
+--find-links https://data.pyg.org/whl/torch-2.2.0+cu118.html
+
+torch==2.2.0
+torchvision==0.17.0
+torchaudio==2.2.0
+torch-geometric
+torch-scatter
+torch-sparse
+torch-cluster
+
+# Flatland and other dependencies
+flatland-rl==2.2.1
+jupyter
+ipycanvas
+torchviz
+pyyaml
+wandb
+pip-autoremove
